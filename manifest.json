@@ -1,0 +1,9 @@
+{
+  "id": "device-agent",
+  "name": "Device Agent",
+  "version": "0.2.7",
+  "minAppVersion": "1.5.0",
+  "description": "Puts vaults on this device on request, with no taps: requests arrive as notes in a hub vault synced by Self-hosted LiveSync.",
+  "author": "John Randall",
+  "isDesktopOnly": false
+}
